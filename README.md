@@ -29,7 +29,7 @@ A responsive multi-page website developed as part of a group coursework project,
 ![Homepage](screenshots/homepage.png)
 
 ### Data Table Page
-![Table Page](screenshots/tablePage.png)
+![Table Page](screenshots/tablepage.png)
 
 ### Content Page
 ![Content Page](screenshots/contentPage.png)
