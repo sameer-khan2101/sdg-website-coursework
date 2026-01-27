@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Table Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+
+      /* Styling for the title of the page */
+      .page_title {
+        text-align: center; 
+        font-size: 36px; 
+        padding: 12px 0; /* Creates spacing between the page title and the header/table */
+      }
+
+      /* Styling for table */
+      .dataTable {
+        width: 100%; /* Ensures table takes the max width allowed by the wrapper */
+        border-collapse: collapse; /* Removes spacing between cells for cleaner look */
+        border-radius: 10px; /* Makes table corners round */
+        overflow: hidden; /* Hides overflowing content in table, preventing layout issues */
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.9); /* Creates shadow around table for polished look */
+      }
+
+      /* Styling for logo in table */
+      .table_logo {
+        display: inline;
+        vertical-align: middle; /* Aligns the logo with the name */
+        height: 50px;
+      }
+      
+      /* Styling for logo name in table */
+      .table_logo_name {
+        display: inline; /* Ensure logo name is inline with logo */
+        font-size: 30px;
+        color: white;
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+
+      /* Styling for the colour of table logo row */
+      .dataTable thead tr {
+        background-color: #673ab7;
+      }
+      
+      /* Styling for table cells */
+      .dataTable th, .dataTable td {
+        text-align: center; /* Ensures text within table cells are centered */
+        padding: 10px 13px; /* Increases the size of cells */
+      }
+
+      /* Styling for the headers of the table */
+      .dataTable thead th,tfoot th{
+        background-color: #64b5f6;
+        border: 1px solid #4a90c2; /* Creates border for cell making clearer division and better apearance */
+      }
+      
+      /* Styling for thumbnails in thead */
+      .thumbnails{
+        padding-top: 10px; /* Creates seperation between thumbnail and text */
+        height: 40px;
+        width: 100%;
+        max-width: 100px; /* Ensures thumbnails don't get too wide */
+      }
+      
+      /* Styling to prevent conflicts with border radius and layout issues */
+      .dataTable th:first-child {
+        border-left: none; 
+      }
+      .dataTable th:last-child {
+        border-right: none;
+      }
+
+      /* Styling for continents thead in table */
+      .continents  {
+        background-color: #d0e0f0;
+      }
+      /* Styling for zebra stripping in tbody */
+      .dataTable tbody tr:nth-of-type(even) {
+        background-color: #b9a5d3;
+      }
+      .dataTable tbody tr:nth-of-type(odd) {
+        background-color: #ddd7e1;
+      }
+      
+      /* Styling for table aesthetics */
+      
+      .dataTable tbody tr {
+        border-bottom: 1px solid #a89dae; /* Creates border for cell making clearer division and better apearance */
+      }
+      .dataTable tbody td,
+      tfoot td {
+        border-right: 1px solid #a89dae; /* Creates border for cell making clearer division and better apearance */
+      }
+
+      /* Styling to prevent conflicts with border radius and layout issues */
+      .dataTable tbody td:last-child {
+        border-right: none;
+      }
+      .dataTable td:last-child {
+        border-right: none;
+      }
+
+      .dataTable tfoot tr td {
+        background-color: #d0e0f0;
+        border-top: 1px solid #4a90c2; /* Creates border for cell making clearer division and better apearance */
+      }
+      .dataTable tfoot th {
+        background-color: #64b5f6;
+        border-top: 1px solid #4a90c2; /* Creates border for cell making clearer division and better apearance */
+        border-right: 1px solid #4a90c2; /* Creates border for cell making clearer division and better apearance */
+      }
+      .dataTable tfoot tr:last-of-type {
+        border-bottom: 2px solid #673ab7;  /* Creates a bottom border to make table look better */
+      }
+
+      /* Styling to make icons within tbody enlarge when hovered over */
+      .dataTable  tbody td:hover {
+        font-size: 25px;
+      }
+
+      /* Styling to make tooltip parent */
+      .tooltip{
+        position: relative; 
+      }
+
+      /* Styling for tooltiptext */
+      .tooltip .tooltiptext{
+        font-size: 12px;
+        visibility: hidden; /* Hides tooltiptext so it can become visible when hovered over */
+        background-color: white;
+        width: 140px;
+        text-align: center;
+        padding: 5px 0;
+        border-radius: 6px;
+        position: absolute; /* Allows text to be positioned above thumbnail */
+        /* Styling to position tooltip */
+        left: 50%;
+        top: 18px;
+        margin-left: -70px;
+      }
+      .tooltip:hover .tooltiptext{
+        visibility: visible; /* Makes tooltiptext visible when hovered over */
+      }
+
+      /* Styling for arrow from tooltip */
+      .tooltip .tooltiptext::before{
+        content: ""; 
+        border: 5px solid; /* The size and style of triangle */
+        border-color: white transparent transparent transparent; /* Only top part is visble to form an arrow */
+        position: absolute;
+        top: 100%; /* Positions arrow right below tooltip */
+        left: 50%; /* Centers arrow horizontally */
+        margin-left: -5px; /* Offsets the arrow so it's perfectly in the center */
+      }
+
+      /* Styling for links within cells of the table */
+      .cell-with-link a{
+        font-size: 14px;
+        text-decoration: none; /* Removes default underline for link */
+        color: #673ab7;
+      }
+
+      /* Styling for links within cells of the table when hovered over*/
+      .cell-with-link a:hover{
+        text-decoration: underline; /* Link gets a underline when hovered over */
+      }
+      
+    </style>
+  </head>
+  <body>
+    <!-- Header section: Contains navagation bar and logo -->
+    <header>
+      <!-- Logo Image -->
+      <img class="header_logo" src="images/logo.png" alt="Website Logo" />
+
+      <!--Header Navagation bar -->
+      <nav class="header_nav">
+        <!-- Header Navagation bar links -->
+        <ul>
+          <li><a href="#splash.html">Splash</a></li>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="#volunteer.html">Volunteer</a></li>
+          <li><a href="table.html" class="active">Table</a></li>
+          <li><a href="#profile.html">User Profile</a></li>
+          <li><a href="#feedback.html">Feedback</a></li>
+          <li><a href="#sitemap.html">Sitemap</a></li>
+          <li><a href="#team.html">Team</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Backround container to apply blurred effect -->
+    <div class="backround-blur">
+      <!-- Wrapper to center the content on the page -->
+      <div class="wrapper">
+        <!-- Main content area where page-specific content is displayed -->
+        <main class="content" style="padding-bottom: 30px">
+
+          <!-- Title for the Page -->
+          <h1 class="page_title">Literacy Rates by Country</h1>
+          
+          <!-- Table  -->
+          <table class="dataTable">
+
+            <thead>
+
+              <!-- Logo Row -->
+              <tr class="logo_section">
+                <td colspan="5" rowspan="1" style="text-align: center">
+                  <img
+                    src="images/logo_no-backround_nameless.png"
+                    alt="Website logo without the name"
+                    class="table_logo"
+                  />
+                  <h3 class="table_logo_name">GREEN</h3>
+                </td>
+              </tr>
+
+              <!-- Column headers -->
+              <tr>
+                <th scope="col">Continents <img src="images/earth_map.png" alt="Image of the world map" class="thumbnails"></th>
+                <th scope="col">Countries<img src="images/plain_flag.png" alt="Image of a plain flag" class="thumbnails"></th>
+                <th scope="col" class="tooltip">
+                  Literacy Rates<img src="images/book.png" alt="Image of a bag of money" class="thumbnails">
+                  <span class="tooltiptext">literacy rate >=90%</span>
+                </th>
+                <th scope="col" class="tooltip">
+                  Education Investment<img src="images/money_bag.png" alt="Image of a plain flag" class="thumbnails">
+                  <span class="tooltiptext"> Allocates >= 4% of their GDP to education</span>
+                </th>
+                <th scope="col" class="tooltip">
+                  Improvement Over Time<img src="images/line_graph.png" alt="Image of a graph" class="thumbnails">
+                  <span class="tooltiptext">Literacy rates over time </span>
+                </th>
+              </tr>
+            </thead>
+
+            <!-- Literacy Rate Data -->
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="2" class="continents"><b>Europe</b></th>
+                <td> Poland</td>
+                <td><span aria-label="High literacy rate" role="img">&#x2714;</span></td>
+                <td><span aria-label="Good education invesment" role="img">&#x2714;</span></td>
+                <td><span aria-label="Increasing literacy rate" role="img">&#128200;</span></td>
+              </tr>
+              <tr>
+                <td>Portugal</td>
+                <td><span aria-label="High literacy rate" role="img"></span>&#x2714;</td>
+                <td><span aria-label="Good education invesment" role="img">&#x2714;</span></td>
+                <td><span aria-label="Increasing literacy rate" role="img">&#128200;</span></td>
+              </tr>
+              <tr>
+                <th scope="rowgroup" rowspan="2" class="continents"><b>Asia</b></th>
+                <td>India</td>
+                <td><span aria-label="Low literacy rate" role="img">&#x2716;</span></td>
+                <td><span aria-label="Good education invesment" role="img">&#x2714;</span></td>
+                <td><span aria-label="Increasing literacy rate" role="img">&#128200;</span></td>
+              </tr>
+              <tr>
+                <td>Thailand</td>
+                <td><span aria-label="High literacy rate" role="img">&#x2714;</span></td>                  
+                <td><span aria-label="Bad education invesment" role="img">&#x2716;</span></td>
+                <td><span aria-label="Decreasing literacy rate" role="img">&#128201;</span></td>
+              </tr>
+              <tr>
+                <th scope="rowgroup" rowspan="2" class="continents"><b>Africa</b></th>
+                <td>Chad</td>
+                <td><span aria-label="Low literacy rate" role="img">&#x2716;</span></td>
+                <td><span aria-label="Bad education invesment" role="img">&#x2716;</span></td>
+                <td><span aria-label="Decreasing literacy rate" role="img">&#128201;</span></td>
+              </tr>
+              <tr>
+                <td>Ethiopa</td>
+                <td><span aria-label="Low literacy rate" role="img">&#x2716;</span></td>
+                <td><span aria-label="Good education invesment" role="img">&#x2714;</span></td>
+                <td><span aria-label="Increasing literacy rate" role="img">&#128200;</span></td>
+              </tr>
+            </tbody>
+            <!-- Table footer -->
+            <tfoot>
+              <tr>
+                <th scope="row" colspan="2">Highest Performer</th>
+                <td>Poland</td>
+                <td class="cell-with-link">
+                  Ethiopa 
+                  <div><a href="https://ourworldindata.org/grapher/total-government-expenditure-on-education-gdp?tab=chart&region=Africa&country=THA~TCD~POL~ETH~PRT~IND" target="_blank">Link to data</a></div>
+                </td>
+                <td class="cell-with-link">
+                  India
+                  <div><a href="https://ourworldindata.org/grapher/cross-country-literacy-rates?country=POL~ETH~TCD~THA~PRT~IND" target="_blank">Link to data</a></div>
+                </td>
+              </tr>
+            </tfoot>
+
+          </table>
+        </main>
+      </div>
+    </div>
+
+    <!-- Footer section: Contains Student’s editor page links and copywright notice -->
+    <footer>
+      <!-- Footer Navagation Heading -->
+      <h3 style="text-align: center"><u>Student's editor page links</u></h3>
+
+      <!-- Footer Navagation links -->
+      <ul class="footer_nav">
+        <li><a href="#pageEditor_ST1.html">student 1</a></li>
+        <li><a href="pageEditor_ST2.html">student 2</a></li>
+        <li><a href="#pageEditor_ST3.html">student 3</a></li>
+        <li><a href="#pageEditor_ST4.html">student 4</a></li>
+      </ul>
+
+      <!-- Horizontal line -->
+      <hr class="blue_line" />
+
+      <!-- Copyright notice -->
+      <section style="text-align: center">
+        <p>&copy; 2025 Green. All Rights Reserved</p>
+      </section>
+    </footer>
+  </body>
+</html>

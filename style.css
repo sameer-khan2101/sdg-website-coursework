@@ -1,0 +1,150 @@
+/* Remove default margin from all elements */
+*{
+    margin: 0;
+}
+
+/* Styling for Header */
+header {
+    width: 100%; /* Makes header span full width */
+    text-align: center; /* Centers elemnts in header */
+    background-color: #673AB7; 
+    border-bottom: 8px groove #64B5F6 ;
+    position: fixed !important; /* Ensures header is fixed at the top of screen */
+    top: 0 !important; /* Keeps header at the top of screen */
+    z-index: 1; /* Ensures header stays above other content */
+}
+
+/* Styling to overwrite the styling for validation/editor pages so webpages have consistent styling */
+header, footer{
+    padding: 0 !important;
+    margin: 0 !important;
+    font-family: 'Times New Roman', Times, serif !important;
+}
+/* Logo inside Header */
+.header_logo{
+    position: absolute; /* Positions the logo relative to the header*/
+    height: 100%; /* Matches to the height of the header*/
+    width: 60px;
+}
+
+/*Header Navigation Bar */
+.header_nav {
+    list-style-type: none; /* Removes bullet points */
+    display: inline-block; /* Makes logo inline with nav bar */
+    width: 573px; 
+    margin-left: 20px; /* Moves bar further away from logo */
+}
+
+/* Header Navigation Bar List Items */
+.header_nav li {
+    display: inline-block; /* Nav items are aligned in a row */
+}
+
+/* Header Navigation Bar Links*/
+.header_nav li a {
+    display: block; /* Makes links block elements, making them take the full width of their container */
+    color: black;
+    font-weight: bold;
+    text-decoration: none; /* Removes default underline for link */
+    font-size: 12px;
+    padding : 11px; /* Adds spacing inside links*/
+    background-color: #673AB7;
+    color: white;
+}
+
+/* Header Navigation Bar Links hover effects */
+.header_nav li a:hover{
+    background-color: #64B5F6; /* Link block changes to this color when hovered over */ 
+    padding: 8px 11px ;
+}
+
+/* Active page identifier */
+.header_nav ul li a.active{
+    background-color: #64B5F6; /* Active page backround colour changes*/
+    padding: 8px 11px ;
+}
+
+/*Background image*/
+body{
+    background-image: url(images/backround_image.jpg); /* Image in the backround */
+    background-repeat: no-repeat ; /* Image doesn't repeat */
+    background-position: center; /* Centers image horizontally */
+    background-attachment: fixed; /* Sets image in a fixed position */
+    background-size: cover; /* Image takes entire space of entire backround */
+}
+
+/*Backround blurred to better see the text*/
+.backround-blur{
+    background: rgba(255, 255, 255, 0.8);
+}
+/*Wrapper for main content */
+.wrapper {
+    margin: 0 auto; /* Centers the wrapper */   
+    width: 100%;/* Wrapper takes full width of the screen until the max-width is reached*/    
+    max-width: 1000px; /*Prevents the content from stretching too wide*/
+    min-height: 89vh; /* Helps visualise how page will look*/
+}
+
+/*Main Content Styling */
+.content {
+    padding-top: 44px; /* Adds space above content so header doesn't overlap it */
+    color: #444444; /* Default text colour for content  */
+}
+
+/*Styling for Footer*/
+footer{
+    position: relative;
+    bottom: 0; /* Keeps footer at the bottom of the page*/
+    width: 100%; /* Makes footer span full width */
+    background-color: #673AB7;
+    border-top: 7px ridge #64B5F6;
+    color: white;
+    z-index: 0;/* Makes footer be beneath the go to top button */
+}
+
+/* Go to top button styling */
+.top{
+    z-index: 1 !important;/*Makes go to top button be above the footer */
+}
+
+/* Footer Navigation Bar */
+.footer_nav{
+    list-style: none; /* Removes bullet points */
+    text-align: center; /* Centers elemnts in footer nav bar */
+}
+
+/* Footer Navigation Bar List Items */
+.footer_nav li {
+    display: inline-block;  /* Nav items are aligned in a row */
+}
+
+/* Footer Navigation Bar Links */
+.footer_nav li a {
+    padding: 2px 40px;
+    text-decoration: none; /* Removes default underline for link */
+    font-weight: bold;
+    color: white;
+    font-size: 14px;     
+}
+
+/* Header Navigation Bar Links hover effects */
+.footer_nav li a:hover{
+    background-color: #64B5F6; /* Link block changes to this color when hovered over */
+    padding: 2px 40px ;
+}
+
+/*Blue Styling for Horizontal Line*/
+.blue_line{
+    border: none; /* Removes default border */
+    height: 2px; /* Thickness of line */
+    background-color: #64B5F6; /* Colour of line*/
+}
+
+/* Styling to overwrite the styling for validation/editor pages so webpages have consistent styling  */
+footer section{
+    background-color: #673AB7 !important;
+    margin-bottom: 0 !important;
+    padding: 0 !important;
+}
+
+

@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Editor Student 2 - Mohammed Khan</title>
+    
+    <link rel="stylesheet" href="css/pageEditor_validator.css"> <!-- External CSS link -->
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    
+    <!-- Update the header and the footer to be consistent with the rest of the pages you implemented -->
+
+    <header>
+        <!-- Logo Image -->
+      <img class="header_logo" src="images/logo.png" alt="Website Logo" />
+
+      <!--Header Navagation bar -->
+      <nav class="header_nav">
+        <!-- Header Navagation bar links -->
+        <ul>
+          <li><a href="#splash.html">Splash</a></li>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="#volunteer.html">Volunteer</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="#profile.html">User Profile</a></li>
+          <li><a href="#feedback.html">Feedback</a></li>
+          <li><a href="#sitemap.html">Sitemap</a></li>
+          <li><a href="#team.html">Team</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="stud" style="margin-top: 50px;">
+        <h2>Mohammed Sameer Khan, Student 2</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+
+            <!-- Update those first three sections for the pages you were responsible to implement -->
+
+            <section>
+                <h2 id="home">Home Page</h2>
+                    <h3>Technical Description</h3>
+                            <h4>Website Identity</h4>
+                            <ul>
+                                <li>The website logo is placed inside the <code>&lt;h1&gt;</code> tag along with the group name. </li>
+                                <li>The <code>&lt;h1&gt;</code> tag signifies the most important heading on the page, which why i chose to use it for the group/web name.</li>
+                                <li>I styled the logo with float: left;, allowing it to be beside the logo and padding-top: 15px;, which moved the logo down so it can be completely inline with the web name. </li>
+                            </ul>
+                            <h4>Website Mission</h4>
+                            <ul>
+                                <li>I styled the text of the website mission with text-shadow: 2px 2px 1px #673ab7;, this was because it was difficult to read the web mission due to the colour of text i wanted. The text shadow created contrast with backround, improving readabilty.</li>
+                            </ul>
+                            <h4>Links to Content pages</h4>
+                            <ul>
+                                <li>I decided to have card style links to link the content pages to the home page.</li>
+                                <li>All of the cards were wrapped in a <code>&lt;section&gt;</code> and within that section i include a <code>&lt;h3&gt;</code> tag above the card container to indicate the purpose of the section, making it easier for readers to know that the card links to different content pages.</li>
+                                <li>I wrapped all of the cards in a <code>&lt;div&gt;</code> with a class called "card-container", to control position of the cards and i gave each card a class called "card", so i would be able to style the cards. </li>
+                                <li>I styled the card-container with text-align: center;, aligning the cards in the center of the card container.</li>
+                                <li>Each individual card with class name "card" was styled with display: inline-block;, which made cards align in a row and i used margin: 0 5px;, to create space between the cards. </li>
+                                <li>To put images in backround of my card, i styled the card with background-image: url(), background-position: center; to center image horizontally and background-size: cover; to make sure image covers the card completely. </li>
+                                <li>The text within the each card was wrapped in a <code>&lt;div&gt;</code> with a class name "card_hover_effect", to style the text within the cards., and make it only visible when hovered over.  </li>
+                                <li>I syled the text within the cards with color: rgba(255, 255, 255, 0);, to ensure it is not visible until hovered over.</li>
+                            </ul>
+                    
+                    <h3>Accessibility</h3>
+                            <ul>
+                                <li>I styled the text of the website mission with text-shadow: 2px 2px 1px #673ab7;, ensuring text is readable against backround.</li>
+                                <li>All the images used in the home page contain alt attribute, to make sure screen readers are able to describe the logo to visually impaired users.</li>
+                                <li>Proper heading structure, for example h1 for website name, helps screen readers as semantinc headings are being used.</li>
+                            </ul>
+                    
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST2.html#homeVal">Link to the validation page</a>, use the marker to jump to the corresponding section of the validation page.</p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                    <h3>Link to the page</h3>
+                        <p><a href="home.html">Link to the actual page.</a></p>
+            </section>
+
+            <section>
+                <h2 id="table">Table Page</h2>
+                    <h3>Technical Description</h3>
+                            <h4>Table structure and Aesthetics</h4>
+                            <ul>
+                                <li>To removes spacing between cells for cleaner look i used, i styled the table with border-collapse: collapse;. </li>
+                                <li>To give the table a more modern clean look, i styled it with border-radius: 10px;, which made it corners round and i also styled it with box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);, for a more polished look.</li>
+                                <li>I styled the cells of table with a border css style which had a slightly darker colour than the colour of its cell to create a clearer division and better apearance.</li>
+                                <li>The thumbnails within the the thead were styled with max-width: 100px;, ensuring thumbnails don't get too wide and diffucult to make out what it is.</li>
+                                <li>Special characters like &#x2716; were used in the cells of table body to convey specific information visually.</li>
+                            </ul>
+                            <h4>Table interactivity</h4>
+                            <ul>
+                                <li>The font size of the cells of table body increased when hovered over using :hover styles.</li>
+                                <li>Tooltip apears when user hovers over thumbnails in the header of the table.</li>
+                                <li>The tooltip was styled with css style visibility: hidden;, which hides tooltiptext so it can become visible when hovered over.</li>
+                            </ul>
+
+                    <h3>Accessibility</h3>
+                        <ul>
+                            <li>Table body rows were styled with alternating rows with different colours(zebra stripping) to improve readability by using css style .dataTable tbody tr:nth-of-type() to target the odd and even rows in the table body. </li>
+                            <li>Alt attributes are used to describe the img of logo in the thead and also the thumbnails in thead, to make sure screen readers are able to describe the images in table to visually impaired users.</li>
+                            <li>Aria labels and role = "img" were used to describe the special characters used in tbody cells which provide a text label which is read out by screen readers, leading to better experiences for visually impaired users.</li>
+                            <li>On top of using proper table tags like <code>&lt;Thead&gt;</code>, <code>&lt;Tbody&gt;</code> and <code>&lt;Tfoot&gt;</code>, i used attributes scope = "row", scope = "col" and scope = "rowgroup" to define whether table header applies to a row, column or group of rows, which helps screen readers correctly associate header cells with their corresponding data cells, leading to visually impaired users navigating more easily and better understanding the table.</li>
+                        </ul>
+
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST2.html#tableVal">Link to the validation page</a>, use the marker to jump to the corresponding section of the validation page.</p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="table.html">Link to the actual page.</a></p>
+            </section>
+
+            <section>
+                <h2 id="content">Content Page</h2>
+                    <h3>Technical Description</h3>
+                            <h4>Styling of content Sections</h4>
+                            <ul>
+                                <li>Each section within the content page was put inside a <code>&lt;Section&gt; tag</code> to define the different sections within the page.</li>
+                                <li>The content(main tag) was styled with css styling margin-left: 170px;, preventing content from being hidden underneath fixed sidebar.</li>
+                                <li>The width of each section was 65vw because i wanted the width to increase as screen size increases but i decided on the max-width to be 850px so it can't get too wide and ruin the layout.</li>
+                                <li>I styled the sections with css styling of border-radius: 10px; to make the corners of sections round and box-shadow: 0 0 20px rgba(0, 0, 0, 0.9); to create shadow around content sections for polished look.</li>
+                                <li>To center the images within the sections of my content page i used css styling display: block; margin: 0 auto;.</li>
+                            </ul>
+                            <h4>Internal linking</h4>
+                            <ul>
+                                <li>To link specific sections with the page i gave every section within the page an id attribute to be targeted by the sidebar. </li>
+                            </ul>
+                            <h4>Internal navigation menu</h4>
+                            <ul>
+                                <li>I decided to make a side bar for a internal navagation menu.</li>
+                                <li>I decided to style the sidebar with position: fixed; to ensure the sidebar stays in the same place on page. </li>
+                                <li>I wanted sidebar to start from the top left corner of screen so i styled it with left: 0; top: 0; but the sidebar became hidden underneath the header and to fixed that i added css styling to side bar padding-top: 44px; to ensure it starts below the header.</li>
+                            </ul>
+                            <h4>Go to top button</h4>
+                            <ul>
+                                <li>I decided to style the go to top button with position: fixed; to ensure the button stays in the same place on page.</li>
+                                <li>The # symbol is used in the href attribute in go to top button for navigation to the top of the page.</li>
+                            </ul>
+                        
+
+                    <h3>Accessibility</h3>
+                        <ul>
+                            <li>This page uses semantic html tags like nav, aside and section to improve screen reader navigation. </li>
+                            <li>All the images used in the content page contain alt attribute, to make sure screen readers are able to describe the images in the sections to visually impaired users.</li>
+                        </ul>
+
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST2.html#contentVal">Link to the validation page</a>, use the marker to jump to the corresponding section of the validation page.</p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="content_ST2.html">Link to the actual page.</a></p>
+            </section>
+
+            <section>
+                <h2 id="challenge"> Challenges and Lessons Learned</h2>
+                    <ul>
+                        <li>While making my table for the table page, i didn't know how to make my table accessible. This was resolved when a came across a page on the w3.org website for accessibility for tables. I learnt that screen readers need to told which data cells associated with which header by using the scope attribute.</li>
+                        <li>Another challenge that occurred was in my content page whenever i would press on the link in my side bar to go to a specific section, a part of the section i would want to go to was hidden underneath the header. To fix this i found i could use scroll-padding-top: css style to html tag. The lesson i learnt from this was that was to always consider how other elements on your page will affect what you want to when styling in css.</li>
+                        <li>One of my task for table page was to include tooltips for the thumbnails in header for additional infomation but i didn't know what tooltips was and didn't know how to make it and i also didn't know how to make the backround image for my card links in the homepage. The way i solved these problems was i found youtube videos explaining how to make a tooltip and how to change backround into an image, and i modified thoses codes to fit my specfic needs(to make tooltips for my table and images in backround of cards in homepage). The lesson i learnt from this is the importance of research and adaption in problem-solving.  </li>
+
+                    </ul>
+            </section>
+
+            <section>
+                <h2 id="compliance"> Compliance</h2>
+                <h4>Accessibility Compliance</h4>
+                <ul>
+                    <li>I have use alt text for all images in web pages to support screen readers and to ensure access to users with disabilities.</li>
+                    <li>I used proper heading structure in my pages for readability.</li>
+                    <li>I have used high colour contrast within my pages for better visibility</li>
+                    <li>I have implemented ARIA attributes when necessary, for example to describe icons in the table.</li>
+                    
+                </ul>
+                <h4>Content Integrity</h4>
+                <ul>
+                    <li> The webpages content is educational and relevant to the theme of SDG.</li>
+                    <li>I have just used royaly free images for my webpages and no copyrighted images.</li>
+                </ul>
+                <h4>Data Privacy and Security</h4>
+                <ul>
+                    <li>My webpages do not collect or store sensitive user data.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 id="ref">References</h2>
+                <p>Provide links to resources you used following a consistent format (e.g., APA, MLA, or a simplified style). For example:<br><br>
+                    <ul class="ref">
+                        <li>
+                            <p><u>Reference for where i adapted code from to change backround image of card</u></p>
+                            <li>Bro Code. “How to Include a CSS Background Image 🏙️.” YouTube, 21 Sept. 2023, www.youtube.com/watch?v=_oFWg_NlKdo.</li>
+                        </li>
+                        <li>
+                            <p><u>Reference for where i got royalty free images for backround of web template</u></p>
+                            <li>Pixabay. “Silver Ipad on White Book Page · Free Stock Photo.” Pexels, 9 Aug. 2017, www.pexels.com/photo/silver-ipad-on-white-book-page-289737/. Accessed 13 Feb. 2025.</li>
+                        </li>
+                        <li>
+                            <p><u>References for where i got royalty free images for cards from</u></p>
+                            <li>Unsplash (2020). Photo by Adam Winger on Unsplash. [online] unsplash.com. Available at: https://unsplash.com/photos/boy-in-gray-sweater-beside-boy-in-gray-and-white-plaid-dress-shirt-7fF0iei80AQ.</li>
+                            <li>Billetto Editorial. “Woman Doing Painting during Daytime.” Unsplash.com, Unsplash, 8 Aug. 2017, unsplash.com/photos/woman-doing-painting-during-daytime-YvLd3xbo0ac. Accessed 15 Feb. 2025.</li>
+                            <li>Unsplash. “Photo by Kenny Eliason on Unsplash.” Unsplash.com, 27 Oct. 2017, unsplash.com/photos/man-and-woman-sitting-on-chairs-zFSo6bnZJTw.</li>
+                            <li>Unsplash. “Photo by Nikhita S on Unsplash.” Unsplash.com, 2 Apr. 2018, unsplash.com/photos/woman-standing-writing-on-black-chalkboard-NsPDiPFTp4c.</li>
+                        </li>
+                        
+                        <li>
+                            <p><u>References for for where i got royalty free images for thumbnails for table from, where i learnt how to make table accessible and video where i adapted code from to create tooltips for thumbmails</u></p>
+                            <li>Burprich, Christian F. “Browser, Earth, Global, Globe, International, Internet, Map Icon - Free Download.” Iconfinder, 2025, www.iconfinder.com/icons/16999/browser_earth_global_globe_international_internet_map_planet_world_icon. Accessed 20 Feb. 2025.</li>
+                            <li>Ionicons. “Flag Icon - Free Download on Iconfinder.” Iconfinder, 2025, www.iconfinder.com/icons/211746/flag_icon. Accessed 20 Feb. 2025.</li>
+                            <li>Streamline Design Inc. “Read, Book Icon - Free Download on Iconfinder.” Iconfinder, 2025, www.iconfinder.com/icons/185072/read_book_icon. Accessed 20 Feb. 2025.</li>
+                            <li>diogo marquetti. “Bag, $, Financial, Money Icon - Free Download on Iconfinder.” Iconfinder, 2025, www.iconfinder.com/icons/4635003/bag_$_financial_money_icon. Accessed 20 Feb. 2025.</li>
+                            <li>Bootstrap Icons. “Graph, up Icon - Free Download on Iconfinder.” Iconfinder, 2025, www.iconfinder.com/icons/9040378/graph_up_icon. Accessed 20 Feb. 2025.</li>
+                            <li>Initiative (WAI), W3C Web Accessibility. “Tables Tutorial.” Web Accessibility Initiative (WAI), www.w3.org/WAI/tutorials/tables/.</li>
+                            <li>Knowledge Meetup. “How to Create a Tooltip with HTML and CSS Only | CSS Tip | Knowledge MeetUp.” YouTube, 5 Feb. 2023, www.youtube.com/watch?v=msyl-NSy-0o. Accessed 22 Feb. 2025.</li>
+                        </li>
+                        <li>
+                            <p><u>References for for where i got royalty free images for images used in content pages and where i learnt scroll-padding-top: css style</u></p>
+                            <li>ThisisEngineering (2020). woman in blue shirt holding clear glass bowl. [online] Unsplash.com. Available at: https://unsplash.com/photos/woman-in-blue-shirt-holding-clear-glass-bowl-xoCrMyMFt7s [Accessed 26 Feb. 2025].</li>
+                            <li>Unsplash (2020). Photo by Chris Montgomery on Unsplash. [online] unsplash.com. Available at: https://unsplash.com/photos/macbook-pro-displaying-group-of-people-smgTvepind4.</li>
+                            <li>Pradhan, S. (2025). A close up of a cell phone with icons on it. [online] Unsplash.com. Available at: https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-icons-on-it-gEpncIlZq7c [Accessed 26 Feb. 2025].</li>
+                            <li>Mitro, Bob. “One Line CSS Solution to Prevent Anchor Links from Scrolling behind a Sticky or Fixed Header.” the Official Publii Blog , Bob Mitro, 7 Jan. 2025, getpublii.com/blog/one-line-css-solution-to-prevent-anchor-links-from-scrolling-behind-a-sticky-header.html. Accessed 28 Feb. 2025.</li>
+                        </li>
+                        
+                    </ul>
+            </section>
+
+            <p class="top"><a href="#">Go top</a></p>
+        </main>
+
+        <!-- Sidebar area -->
+        <aside>
+            <h3>Core pages developed:</h3>
+
+        <!-- Customize this to the role you undertook. Keep only the list items you were responsible to develop, delete the rest -->
+        <ul class="top-level-ul">
+            <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+            <li>Student 2</li>
+                <ul>
+                    <li><a href="home.html">Home page </a></li>
+                    <li><a href="table.html">Table page</a></li>
+                    <li><a href="content_ST2.html">Content page</a></li>
+                </ul>
+            <li><a href="#challenge">Challenges and Lessons Learned</a></li>
+            <li><a href="#compliance">Compliance</a></li>
+            <li><a href="#ref">References</a></li>
+        </ul>
+        </aside>
+    </div>
+
+    <footer>
+        
+      <!-- Footer Navagation Heading -->
+      <h3 style="text-align: center"><u>Student's editor page links</u></h3>
+
+      <!-- Footer Navagation links -->
+      <ul class="footer_nav">
+        <li><a href="#pageEditor_ST1.html">student 1</a></li>
+        <li><a href="pageEditor_ST2.html">student 2</a></li>
+        <li><a href="#pageEditor_ST3.html">student 3</a></li>
+        <li><a href="#pageEditor_ST4.html">student 4</a></li>
+      </ul>
+
+      <!-- Horizontal line -->
+      <hr class="blue_line" />
+
+      <!-- Copyright notice -->
+      <section style="text-align: center">
+        <p>&copy; 2025 Green. All Rights Reserved</p>
+      </section>
+    </footer>
+</body>
+</html>
